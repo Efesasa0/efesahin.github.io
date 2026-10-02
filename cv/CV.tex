@@ -1,0 +1,160 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[a4paper,margin=0.6in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\pagestyle{empty}
+
+% Define general section formatting
+\newcommand{\cvsection}[1]{\vspace{\sectionspacing} \section*{#1} \vspace{-0.3cm}\hrule \vspace{0.2cm}}
+\newcommand{\indentation}{0.3cm} % Global indentation variable
+\newcommand{\spacing}{0.2cm} % Global spacing between items
+\newcommand{\sectionspacing}{-0.6cm} % Global spacing between sections
+\newcommand{\customindent}{\hspace*{\indentation}} % Apply global indentation
+\newcommand{\customindenttwo}{\hspace*{0.3cm}} % Apply deeper indentation for paragraphs
+\newcommand{\customindentone}{\hspace*{0.15cm}} % Apply deeper indentation for paragraphs
+
+% Environment for full paragraph indentation
+\newenvironment{blockindent}{%
+  \begin{list}{}{%
+    \setlength{\leftmargin}{1.2cm}%
+    \setlength{\itemindent}{0cm}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\topsep}{0pt}%
+  }%
+  \item[]}{\end{list}}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}
+\renewcommand{\arraystretch}{1.2}
+\setlength{\parindent}{0pt} % Remove standard paragraph indentation
+
+\begin{document}
+
+% Header
+\noindent
+\begin{minipage}{0.5\textwidth}
+	{\Huge \textbf{Efe Sahin}} \\
+	\vspace{0.1cm}
+	{\small \href{https://www.efe-sahin.com}{https://www.efe-sahin.com}}
+\end{minipage}
+\begin{minipage}{0.5\textwidth}
+	\raggedleft
+	{\small \textbf{Email:} efesasa@gmail.com} \\
+	{\small \textbf{Mobile:} +44-7554-685702}
+\end{minipage}
+
+% About Section
+\vspace{0.3cm}
+\noindent\small ML researcher and engineer with a data engineering background, now focused on physics-informed ML.
+\vspace{0.3cm}
+
+% Education Section
+\cvsection{Education}
+\begin{flushleft}
+	\customindent\textbf{MSc in Machine Learning} \hfill Sep 2025 -- Sep 2026 \\
+	\customindenttwo\textit{University College London} \hfill \textit{Bloomsbury, London} \\
+	\begin{blockindent}
+		\textbf{Modules:} Probabilistic and Unsupervised Learning, Supervised Learning,
+		Bayesian Deep Learning, Machine Vision, Statistical NLP, Reinforcement Learning,
+		Open-Endedness and General Intelligence, Generative AI.
+	\end{blockindent}
+
+	\vspace{\spacing}
+	\customindent\textbf{BS in Computer Science; GPA: 3.40} \hfill Aug 2020 -- May 2023 \\
+	\customindenttwo\textit{The Pennsylvania State University} \hfill \textit{University Park, PA} \\
+	\begin{blockindent}
+		Literature review on IMU sensors for detecting traumatic brain injury (TBI); awarded 2nd place.
+	\end{blockindent}
+\end{flushleft}
+
+% Professional Experience
+\cvsection{Professional Experience}
+\begin{flushleft}
+	\customindent\textbf{AI Engineer} \hfill Oct 2024 -- Apr 2025 \\
+	\customindenttwo\textit{Ideogen AG} \hfill \textit{Sariyer, IST} \\
+	\begin{blockindent}
+		Advised on AI feasibility for 5 hematology-focused healthcare projects across clinical and sales teams.
+		Built a Dockerized agentic intranet on AWS EC2 (LangChain, Groq, LlamaIndex) with
+		external database APIs, a Streamlit/PostgreSQL MAP patient-tracking portal, and an oncology RAG over $>$100 articles.
+	\end{blockindent}
+	\vspace{\spacing}
+
+	\customindent\textbf{Data Engineer} \hfill Aug 2023 -- Apr 2024 \\
+	\customindenttwo\textit{Columbia Data Analytics} \hfill \textit{Manhattan, NY} \\
+	\begin{blockindent}
+		Analyzed healthcare insurance data with PySpark ETL pipelines on Databricks, automating weekly
+		patient attrition reports; refactored legacy code for longitudinal tracking.
+	\end{blockindent}
+\end{flushleft}
+
+% Research and Assistantship Section
+\cvsection{Research and Assistantship}
+\begin{flushleft}
+	\customindent\textbf{MSc Thesis Researcher} \hfill May 2026 -- Sep 2026 \\
+	\customindenttwo\textit{University College London (Advisors: Dr. X. Xue, Dr.
+		I. Shokar, Prof. P. Coveney)} \hfill \textit{Bloomsbury, London} \\
+	\begin{blockindent}
+		Modeled 2D Kolmogorov flows with a Koopman autoencoder for temporal dynamics
+		and a conditional diffusion model for spatial super-resolution, trained on data
+		generated with numerical solvers.
+		\href{https://github.com/Efesasa0/x01}{[Code]}
+	\end{blockindent}
+	\vspace{\spacing}
+
+	\customindent\textbf{Group Research Project (5 members)} \hfill Jan 2026 -- Apr 2026 \\
+	\customindenttwo\textit{University College London (Supervisor: K. Hambardzumyan)} \hfill \textit{Bloomsbury, London} \\
+	\begin{blockindent}
+		Proposed research directions, organized the group and led the literature review.
+		Designed exploratory experiments on circuit sharing, syntax vs. meaning, layer
+		localization and subspace compositionality.
+		\href{https://github.com/Efesasa0/csp}{[Code]}
+	\end{blockindent}
+	\vspace{\spacing}
+
+	\customindent\textbf{Independent Researcher} \hfill Jan 2025 -- Jun 2025 \\
+	\customindenttwo\textit{Sabanci University (Advisors: Prof. E. Aptoula, Prof. G. Taskin)} \hfill \textit{Remote} \\
+	\begin{blockindent}
+		Investigated the integration of neuroscience-inspired methods (SSEVP) into
+		computer vision to improve model explainability. Applied Fast Fourier Transform
+		(FFT) to analyze ResNet50 feature maps and guide pruning strategies.
+	\end{blockindent}
+	\vspace{\spacing}
+
+	\customindent\textbf{Independent Researcher} \hfill Jul 2024 -- Aug 2024 \\
+	\customindenttwo\textit{Istanbul Technical University (Advisor: Prof. G. Taskin)} \hfill \textit{Sariyer, IST} \\
+	\begin{blockindent}
+		Evaluated the LLaVA vision-language model's zero-shot identification of structural
+		damage on a proprietary earthquake dataset, using ITU’s HPC clusters (SLURM).
+	\end{blockindent}
+	\vspace{\spacing}
+
+	\customindent\textbf{Technical Assistant (Volunteer)} \hfill Aug 2023 -- May 2024 \\
+	\customindenttwo\textit{Bogazici University} \hfill \textit{Remote} \\
+	\begin{blockindent}
+		Supported two undergraduate courses ($>$200 students each) with Prof. Onur
+		Baser. Built a randomized anti-cheating test distribution algorithm and
+		visualization pipelines for student performance.
+	\end{blockindent}
+\end{flushleft}
+
+% Projects Section
+\cvsection{Projects \small \href{https://github.com/Efesasa0}{github.com/Efesasa0}}
+\begin{flushleft}
+	\customindent\textbf{Flow Matching ODE Solver:} Toy flow matching model for
+  solving ODEs on grid data. \href{https://github.com/Efesasa0/flow-matching}{[Code]} \\
+	\vspace{\spacing}
+	\customindent\textbf{Ariel Data Challenge:} Deep CNN pipeline on UCL Ariel dataset for exoplanet spectrum prediction. \\
+	\vspace{\spacing}
+	\customindent\textbf{Diffusion Image Generation:} From-scratch DDPM/DDIM implementation for context-based sprite synthesis. \href{https://github.com/Efesasa0/diffusion-image-generation}{[Code]} \\
+	\vspace{\spacing}
+	\customindent\textbf{Smooth Life:} Paper implementation of the continuous version of Conway's Game of Life with GUI controls. \href{https://github.com/Efesasa0/smooth-life}{[Code]} \\
+\end{flushleft}
+
+% Other Section
+\cvsection{Skills}
+\begin{flushleft}
+	{Python, C, PyTorch, PySpark, Docker, Git, SLURM, Linux}\hfill \textbf{Hobbies:} Drums, \href{https://www.goodreads.com/user/show/123541383-efe-sahin}{Reading}\\
+\end{flushleft}
+
+\end{document}

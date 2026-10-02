@@ -1,0 +1,14 @@
+blog/drafts/
+notes/
+pics/*
+!pics/public/
+Logs.md
+DS_Store
+.mypy_cache/
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
