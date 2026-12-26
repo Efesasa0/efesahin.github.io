@@ -3,7 +3,7 @@ notes/
 pics/*
 !pics/public/
 Logs.md
-DS_Store
+.DS_Store
 .mypy_cache/
 *.aux
 *.fdb_latexmk

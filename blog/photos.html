@@ -3,48 +3,118 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Thin</title>
+    <title>Photography — Efe Sahin</title>
+
     <style>
-      img {
-        height: 20%;
-        width: 20%;
+      body {
+        max-width: 1000px;
+        margin: 60px auto;
+        padding: 0 24px;
+        font-family: Georgia, serif;
+        font-size: 17px;
+        line-height: 1.7;
+        color: #222;
+        background: #fcfcfc;
+      }
+
+      a {
+        color: #245b96;
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      h1 {
+        font-size: 36px;
+        margin-bottom: 10px;
+      }
+
+      .gallery {
+        columns: 3 240px;
+        column-gap: 12px;
+        margin-top: 24px;
+      }
+
+      .gallery img {
+        width: 100%;
+        height: auto;
+        display: block;
+        margin-bottom: 12px;
+        break-inside: avoid;
+      }
+
+      .childhood {
+        width: 240px;
+        max-width: 100%;
+        height: auto;
+      }
+
+      hr {
+        border: none;
+        border-top: 1px solid #ddd;
+      }
+
+      footer {
+        margin-top: 40px;
+        font-size: 14px;
+        color: #777;
       }
     </style>
   </head>
 
-  <body style="max-width: 80ch">
-    <h1>photos</h1>
-    <hr />
-    Here are some pictures I took recently and a long time ago. 
-    <br />
-    Last updated on 21st of September 2026.
-    <br />
-    <br />
+  <body>
+    <a href="../index.html">← Home</a>
 
-    <img src="../pics/public/photos/343516DB-D58F-497C-A315-9EB0752A3021.jpg" />
-    <img src="../pics/public/photos/IMG_0252.jpeg" />
-    <img src="../pics/public/photos/IMG_1054.JPG" />
-    <img src="../pics/public/photos/IMG_1200.jpeg" />
-    <img src="../pics/public/photos/IMG_1250.jpeg" />
-    <img src="../pics/public/photos/IMG_2294.jpeg" />
-    <img src="../pics/public/photos/IMG_2861.jpeg" />
-    <img src="../pics/public/photos/IMG_3331.jpeg" />
-    <img src="../pics/public/photos/IMG_3960.jpeg" />
-    <img src="../pics/public/photos/IMG_4508.jpeg" />
-    <img src="../pics/public/photos/IMG_5386.jpeg" />
-    <img src="../pics/public/photos/IMG_7735.jpeg" />
-    <img src="../pics/public/photos/IMG_8586.jpeg" />
-    <img src="../pics/public/photos/IMG_8666.jpeg" />
-    <img src="../pics/public/photos/IMG_9544.JPG" />
-    <img src="../pics/public/photos/IMG_9962.JPG" />
-    <br />
-    This is me in 2006:
-    <br />
-    <img src="../pics/public/littleman.jpg"
-    <br />
+    <h1>Photography</h1>
     <hr />
-    <i>Efe Sahin: efe.sahin.25@ucl.ac.uk</i>
-    <br />
-    <i>Last modified July 27 2026</i>
+
+    <p>
+      Here are some pictures I took recently and a long time ago.
+      <br />
+      Gallery last updated September 21, 2026.
+    </p>
+
+    <div class="gallery">
+      <img
+        src="../pics/public/photos/343516DB-D58F-497C-A315-9EB0752A3021.jpg"
+        loading="lazy"
+      />
+      <img src="../pics/public/photos/IMG_0252.jpeg" loading="lazy" />
+      <img src="../pics/public/photos/IMG_1054.JPG" loading="lazy" />
+      <img src="../pics/public/photos/IMG_1200.jpeg" loading="lazy" />
+      <img src="../pics/public/photos/IMG_1250.jpeg" loading="lazy" />
+      <img src="../pics/public/photos/IMG_2294.jpeg" loading="lazy" />
+      <img src="../pics/public/photos/IMG_2861.jpeg" loading="lazy" />
+      <img src="../pics/public/photos/IMG_3331.jpeg" loading="lazy" />
+      <img src="../pics/public/photos/IMG_3960.jpeg" loading="lazy" />
+      <img src="../pics/public/photos/IMG_4508.jpeg" loading="lazy" />
+      <img src="../pics/public/photos/IMG_5386.jpeg" loading="lazy" />
+      <img src="../pics/public/photos/IMG_7735.jpeg" loading="lazy" />
+      <img src="../pics/public/photos/IMG_8586.jpeg" loading="lazy" />
+      <img src="../pics/public/photos/IMG_8666.jpeg" loading="lazy" />
+      <img src="../pics/public/photos/IMG_9544.JPG" loading="lazy" />
+      <img src="../pics/public/photos/IMG_9962.JPG" loading="lazy" />
+    </div>
+
+    <p>This is me in 2006:</p>
+
+    <img
+      class="childhood"
+      src="../pics/public/littleman.jpg"
+      alt="Me in 2006"
+      loading="lazy"
+    />
+
+    <footer>
+      <hr />
+      <i>
+        Efe Sahin:
+        <a href="mailto:efe.sahin.25@ucl.ac.uk">efe.sahin.25@ucl.ac.uk</a>
+      </i>
+      <br />
+      <i>Last modified December 26, 2026</i>
+    </footer>
   </body>
 </html>
