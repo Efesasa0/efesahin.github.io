@@ -1,160 +1,90 @@
-\documentclass[a4paper,10pt]{article}
-\usepackage[a4paper,margin=0.6in]{geometry}
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=1.65cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
 \usepackage{enumitem}
-\usepackage{titlesec}
-\usepackage{hyperref}
-\usepackage{graphicx}
+\usepackage{lmodern}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.35em}
 \pagestyle{empty}
+\raggedright
+\AtBeginDocument{\fontsize{11}{14.5}\selectfont}
 
-% Define general section formatting
-\newcommand{\cvsection}[1]{\vspace{\sectionspacing} \section*{#1} \vspace{-0.3cm}\hrule \vspace{0.2cm}}
-\newcommand{\indentation}{0.3cm} % Global indentation variable
-\newcommand{\spacing}{0.2cm} % Global spacing between items
-\newcommand{\sectionspacing}{-0.6cm} % Global spacing between sections
-\newcommand{\customindent}{\hspace*{\indentation}} % Apply global indentation
-\newcommand{\customindenttwo}{\hspace*{0.3cm}} % Apply deeper indentation for paragraphs
-\newcommand{\customindentone}{\hspace*{0.15cm}} % Apply deeper indentation for paragraphs
+\newcommand{\website}{\href{https://www.efe-sahin.com}{efe-sahin.com}}
+\newcommand{\github}{\href{https://github.com/Efesasa0}{github.com/Efesasa0}}
+\newcommand{\email}{\href{mailto:efesasa@gmail.com}{efesasa@gmail.com}}
+\newcommand{\phone}{+44 7554 685702}
+\newcommand{\code}[1]{\href{https://github.com/Efesasa0/#1}{\underline{code}}}
+\newcommand{\summary}{Machine learning researcher focused on interpretability, with a background in complex physical systems.}
+\usepackage[scaled=0.95]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\setlist[itemize]{leftmargin=2.2em,itemsep=0.2em,topsep=0.1em,parsep=0pt}
+\newcommand{\heading}[1]{\par\vspace{0.75em}\textbf{#1}\par}
+\newcommand{\entry}[2]{\par\vspace{0.3em}\textit{#1}\hfill\textit{#2}\par}
 
-% Environment for full paragraph indentation
-\newenvironment{blockindent}{%
-  \begin{list}{}{%
-    \setlength{\leftmargin}{1.2cm}%
-    \setlength{\itemindent}{0cm}%
-    \setlength{\parsep}{0pt}%
-    \setlength{\topsep}{0pt}%
-  }%
-  \item[]}{\end{list}}
-
-\titleformat{\section}{\large\bfseries}{}{0em}{}
-\renewcommand{\arraystretch}{1.2}
-\setlength{\parindent}{0pt} % Remove standard paragraph indentation
+\newcommand{\thesis}{
+\entry{MSc thesis: predicting turbulent flow with Koopman autoencoders, UCL (\code{x01})}{May 2026 to Sep 2026}
+\begin{itemize}
+  \item Built PyTorch models that predict how turbulent flow evolves and restore its fine detail.
+  \item Generated training data with a solver and ran multi-GPU experiments on the Isambard supercomputer.
+  \item Met my supervisor every week and sent the group lead a one-page summary of progress and blockers.
+\end{itemize}}
+\newcommand{\interp}{
+\entry{Mechanistic interpretability group project, UCL (\code{csp})}{Jan 2026 to Apr 2026}
+\begin{itemize}
+  \item Studied whether a sparse transformer keeps Python syntax and meaning in separate parts of the network.
+  \item Read the literature and checked for overlapping work while the group was choosing its question.
+  \item Arranged the weekly meetings and ran supporting experiments when the topic had to change.
+\end{itemize}}
 
 \begin{document}
+\begin{center}
+{\Large\textbf{Efe Sahin}}\\[0.25em]
+\phone{} | \email{} | \website{} | \github
+\end{center}
+\summary
 
-% Header
-\noindent
-\begin{minipage}{0.5\textwidth}
-	{\Huge \textbf{Efe Sahin}} \\
-	\vspace{0.1cm}
-	{\small \href{https://www.efe-sahin.com}{https://www.efe-sahin.com}}
-\end{minipage}
-\begin{minipage}{0.5\textwidth}
-	\raggedleft
-	{\small \textbf{Email:} efesasa@gmail.com} \\
-	{\small \textbf{Mobile:} +44-7554-685702}
-\end{minipage}
+\heading{Education}
+\begin{itemize}
+  \item MSc Machine Learning, University College London \hfill 2026, Merit
+  \item BS Computer Science, Penn State University \hfill 2023
+\end{itemize}
 
-% About Section
-\vspace{0.3cm}
-\noindent\small Machine learning researcher and engineer interested in complex dynamical systems, emergent computation and mechanistic interpretability.
-\vspace{0.3cm}
+\heading{Research}
+\interp\thesis
+\entry{Explaining vision models, Sabanci University}{Jan 2025 to Jun 2025}
+\begin{itemize}
+  \item Flickered objects in images to see which parts of a vision network respond to them.
+\end{itemize}
+\entry{Recognising earthquake damage, Istanbul Technical University}{Jul 2024 to Aug 2024}
+\begin{itemize}
+  \item Tested how well a vision-language model recognises damaged buildings without extra training.
+\end{itemize}
 
-% Education Section
-\cvsection{Education}
-\begin{flushleft}
-	\customindent\textbf{MSc in Machine Learning; Merit} \hfill Sep 2025 -- Sep 2026 \\
-	\customindenttwo\textit{University College London} \hfill \textit{Bloomsbury, London} \\
-	\begin{blockindent}
-		\textbf{Modules:} Probabilistic and Unsupervised Learning (Gatsby), Supervised Learning,
-		Bayesian Deep Learning, Machine Vision, Statistical NLP, Reinforcement Learning (DeepMind),
-		Open-Endedness and General Intelligence, Generative AI.
-	\end{blockindent}
+\heading{Work History}
+\entry{AI Engineer at Ideogen, Istanbul}{Oct 2024 to Apr 2025}
+\begin{itemize}
+  \item Reviewed projects with my supervisor so we spent time on the ones that mattered.
+  \item Built internal tools for clinical and sales teams, such as an LLM search assistant for cancer articles.
+\end{itemize}
+\entry{Data Engineer at Columbia Data Analytics, New York}{Aug 2023 to Apr 2024}
+\begin{itemize}
+  \item Prepared US healthcare data in PySpark that analysts used to answer pharmaceutical clients' questions.
+  \item Automated a recurring patient report and tidied older code so others could keep using it.
+\end{itemize}
+\entry{Technical Assistant at Bogazici University (volunteer)}{Aug 2023 to May 2024}
+\begin{itemize}
+  \item Helped students, organised lectures online and made randomised exam sheets.
+\end{itemize}
 
-	\vspace{\spacing}
-	\customindent\textbf{BS in Computer Science; GPA: 3.40} \hfill Aug 2020 -- May 2023 \\
-	\customindenttwo\textit{The Pennsylvania State University} \hfill \textit{University Park, PA} \\
-	\begin{blockindent}
-		Literature review on IMU sensors for detecting traumatic brain injury (TBI); awarded 2nd place.
-	\end{blockindent}
-\end{flushleft}
-
-% Research and Teaching Experience Section
-\cvsection{Research and Teaching Experience}
-\begin{flushleft}
-	\customindent\textbf{MSc Thesis Researcher} \hfill May 2026 -- Sep 2026 \\
-	\customindenttwo\textit{University College London (Advisors: Dr. X. Xue, Dr.
-		I. Shokar, Prof. P. Coveney)} \hfill \textit{Bloomsbury, London} \\
-	\begin{blockindent}
-		Developed a Koopman autoencoder for learning turbulent flow dynamics. Generated
-		simulation datasets, investigated long-horizon instability and drift, and explored
-		operator constraints to improve prediction stability. Dissertation: 71.26\%.
-		\href{https://github.com/Efesasa0/x01}{[Code]}
-	\end{blockindent}
-	\vspace{\spacing}
-
-	\customindent\textbf{Mechanistic Interpretability Research Project} \hfill Jan 2026 -- Apr 2026 \\
-	\customindenttwo\textit{University College London (Supervisor: K. Hambardzumyan)} \hfill \textit{Bloomsbury, London} \\
-	\begin{blockindent}
-		Investigated computational mechanisms in a weight-sparse transformer. Proposed research
-		directions, led the literature review and designed experiments on circuit sharing,
-		layer localisation and representational compositionality.
-		\href{https://github.com/Efesasa0/csp}{[Code]}
-	\end{blockindent}
-	\vspace{\spacing}
-
-	\customindent\textbf{Independent Research Project} \hfill Jan 2025 -- Jun 2025 \\
-	\customindenttwo\textit{Sabanci University (Advisors: Prof. E. Aptoula, Prof. G. Taskin)} \hfill \textit{Remote} \\
-	\begin{blockindent}
-		Investigated the integration of neuroscience-inspired methods (SSVEP) into
-		computer vision to improve model explainability. Applied Fast Fourier Transform
-		(FFT) to analyse ResNet50 feature maps and guide pruning strategies.
-	\end{blockindent}
-	\vspace{\spacing}
-
-	\customindent\textbf{Independent Research Project} \hfill Jul 2024 -- Aug 2024 \\
-	\customindenttwo\textit{Istanbul Technical University (Advisor: Prof. G. Taskin)} \hfill \textit{Sariyer, IST} \\
-	\begin{blockindent}
-		Evaluated the LLaVA vision-language model's zero-shot identification of structural
-		damage on a proprietary earthquake dataset, using ITU’s HPC clusters (SLURM).
-	\end{blockindent}
-	\vspace{\spacing}
-
-	\customindent\textbf{Technical Assistant (Volunteer)} \hfill Aug 2023 -- May 2024 \\
-	\customindenttwo\textit{Bogazici University} \hfill \textit{Remote} \\
-	\begin{blockindent}
-		Supported two undergraduate courses ($>$200 students each) with Prof. Onur
-		Baser. Built a randomised anti-cheating test distribution algorithm and
-		visualisation pipelines for student performance.
-	\end{blockindent}
-\end{flushleft}
-
-% Professional Experience
-\cvsection{Professional Experience}
-\begin{flushleft}
-	\customindent\textbf{AI Engineer} \hfill Oct 2024 -- Apr 2025 \\
-	\customindenttwo\textit{Ideogen AG} \hfill \textit{Sariyer, IST} \\
-	\begin{blockindent}
-		Advised on AI feasibility for 5 haematology-focused healthcare projects across clinical and sales teams.
-		Built a Dockerised agentic intranet on AWS EC2 (LangChain, Groq, LlamaIndex) with
-		external database APIs, a Streamlit/PostgreSQL MAP patient-tracking portal, and an oncology RAG over $>$100 articles.
-	\end{blockindent}
-	\vspace{\spacing}
-
-	\customindent\textbf{Data Engineer} \hfill Aug 2023 -- Apr 2024 \\
-	\customindenttwo\textit{Columbia Data Analytics} \hfill \textit{Manhattan, NY} \\
-	\begin{blockindent}
-		Analysed healthcare insurance data with PySpark ETL pipelines on Databricks, automating weekly
-		patient attrition reports; refactored legacy code for longitudinal tracking.
-	\end{blockindent}
-\end{flushleft}
-
-% Projects Section
-\cvsection{Projects \small \href{https://github.com/Efesasa0}{github.com/Efesasa0}}
-\begin{flushleft}
-	\customindent\textbf{SmoothLife:} Paper implementation of the continuous version of Conway's Game of Life with GUI controls. \href{https://github.com/Efesasa0/smooth-life}{[Code]} \\
-	\vspace{\spacing}
-	\customindent\textbf{Flow Matching ODE Solver:} Flow matching model for
-  solving ODEs on grid data. \href{https://github.com/Efesasa0/flow-matching}{[Code]} \\
-	\vspace{\spacing}
-	\customindent\textbf{Ariel Data Challenge:} Deep CNN pipeline on UCL Ariel dataset for exoplanet spectrum prediction. \\
-	\vspace{\spacing}
-	\customindent\textbf{Diffusion Image Generation:} From-scratch DDPM/DDIM implementation for context-based sprite synthesis. \href{https://github.com/Efesasa0/diffusion-image-generation}{[Code]} \\
-\end{flushleft}
-
-% Other Section
-\cvsection{Skills}
-\begin{flushleft}
-	{Python, C, PyTorch, PySpark, Docker, Git, SLURM, Linux}\hfill \textbf{Hobbies:} Drums, \href{https://www.goodreads.com/user/show/123541383-efe-sahin}{Reading}\\
-\end{flushleft}
+\heading{Projects}
+\entry{SmoothLife (\code{smooth-life})}{}
+\begin{itemize}
+  \item Implemented a continuous version of Conway's Game of Life from a paper, with a live view to explore it.
+\end{itemize}
 
 \end{document}
